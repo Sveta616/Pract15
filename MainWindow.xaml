@@ -9,6 +9,7 @@
         DataContext="{Binding RelativeSource={RelativeSource Self}}"
         Background="{DynamicResource PrimaryHueLightBrush}"
         Height="700" Width="900"
+         Title="Окно посетителя товары" 
         Activated="Window_Activated">
 
 

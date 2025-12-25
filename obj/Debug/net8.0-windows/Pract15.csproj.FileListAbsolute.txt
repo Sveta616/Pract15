@@ -1211,3 +1211,4 @@ C:\Users\st310-09\Desktop\Pract15\obj\Debug\net8.0-windows\refint\Pract15.dll
 C:\Users\st310-09\Desktop\Pract15\obj\Debug\net8.0-windows\Pract15.pdb
 C:\Users\st310-09\Desktop\Pract15\obj\Debug\net8.0-windows\Pract15.genruntimeconfig.cache
 C:\Users\st310-09\Desktop\Pract15\obj\Debug\net8.0-windows\ref\Pract15.dll
+C:\Users\st310-09\Desktop\Pract15\obj\Debug\net8.0-windows\Pract15.sourcelink.json
